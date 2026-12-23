@@ -38,3 +38,111 @@ title = "Structural balance"
 [[family]]
 id = 2
 title = "Partition of signed networks"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Structural balance
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "zaslavsky1982"
+family = 1
+order = 1
+authors = "Zaslavsky"
+year = "1982"
+title = "Signed graphs"
+url = "https://doi.org/10.1016/0166-218x(82)90033-6"
+kind = "theory"
+root = "Zaslavsky1982"
+status = "todo"
+
+[[paper]]
+id = "estrada2014"
+family = 1
+order = 2
+authors = "Estrada, Benzi"
+year = "2014"
+title = "Walk-based measure of balance in signed networks: Detecting lack of balance in social networks"
+url = "https://doi.org/10.1103/PhysRevE.90.042802"
+kind = "theory"
+root = "Estrada2014"
+status = "todo"
+
+[[paper]]
+id = "aref2018"
+family = 1
+order = 3
+authors = "Aref, Wilson"
+year = "2018"
+title = "Measuring partial balance in signed networks"
+url = "https://doi.org/10.1093/comnet/cnx044"
+kind = "theory"
+root = "Aref2018"
+status = "todo"
+
+[[paper]]
+id = "kirkley2019"
+family = 1
+order = 4
+authors = "Kirkley, Cantwell, Newman"
+year = "2019"
+title = "Balance in signed networks"
+url = "https://doi.org/10.1103/PhysRevE.99.012320"
+kind = "theory"
+root = "Kirkley2019"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Partition of signed networks
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "traag2009"
+family = 2
+order = 1
+authors = "Traag, Bruggeman"
+year = "2009"
+title = "Community detection in networks with positive and negative links"
+url = "https://doi.org/10.1103/PhysRevE.80.036115"
+kind = "theory+method"
+root = "Traag2009"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "kunegis2010"
+family = 2
+order = 2
+authors = "Kunegis, Schmidt, Lommatzsch, Lerner, De Luca, Albayrak"
+year = "2010"
+title = "Spectral Analysis of Signed Graphs for Clustering, Prediction and Visualization"
+url = "https://doi.org/10.1137/1.9781611972801.49"
+kind = "method"
+root = "Kunegis2010"
+status = "todo"
+note = "In the 2010 SIAM International Conference on Data Mining (SDM 2010), pp. 559-570."
+
+[[paper]]
+id = "hsieh2012"
+family = 2
+order = 3
+authors = "Hsieh, Chiang, Dhillon"
+year = "2012"
+title = "Low rank modeling of signed networks"
+url = "https://doi.org/10.1145/2339530.2339612"
+kind = "theory+method"
+root = "Hsieh2012"
+status = "todo"
+note = "In the 18th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2012), pp. 507-515."
+
+[[paper]]
+id = "cucuringu2019"
+family = 2
+order = 4
+authors = "Cucuringu, Davies, Glielmo, Tyagi"
+year = "2019"
+title = "SPONGE: A generalized eigenproblem for clustering signed networks"
+url = "https://proceedings.mlr.press/v89/cucuringu19a.html"
+kind = "theory"
+root = "Cucuringu2019"
+status = "todo"
+note = "In the 22nd International Conference on Artificial Intelligence and Statistics (AISTATS 2019), PMLR 89, pp. 1088-1098."
