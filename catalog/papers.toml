@@ -1,0 +1,40 @@
+# The papers of this hub, one [[paper]] per repository to be, grouped by family: structural balance
+# and its measures, and the partition of signed networks.
+#
+# The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
+# formalization records the exact citation of its paper in its Phase 0, and corrects the entry
+# here.
+#
+# Fields of a paper:
+#   id          the repository is lean4-<id>: the method's name in lower case when the paper names
+#               one, otherwise first author and year, with a keyword when two papers would share it
+#   family      the [[family]] it belongs to (each paper is in exactly one)
+#   order       its place in the family, by year
+#   short       the method's name, when it has one
+#   kind        "theory" (a structural, limit or complexity theorem), "theory+algorithm",
+#               "theory+method", "method", "empirical" (a study of methods on data, with definitions
+#               or claims worth formalizing), "method+empirical", "theory+empirical", or "survey" (a
+#               synthesis of a field or a problem: its results, methods and open questions)
+#   root        the Lean package, the root of its code and, by default, the paper's name: the
+#               method's name, otherwise first author and year (lean4-netsci's
+#               docs/CONVENTIONS.md, Section 2); for papers that share a repository, the topic's
+#   paper       optional: the paper's name, when it is not the root (CONVENTIONS, Section 2)
+#   status      "todo", "partial" (some results are formalized elsewhere: see covered_by),
+#               "in-progress" (its repository exists), or "formalized"
+#   repo        only when the repository is not named lean4-<id>, as for papers on one topic that
+#               share a repository (CONVENTIONS, Section 3)
+#   commit      for a formalized paper: the commit that other repositories require
+#   uses        other hubs whose library its formalization requires, besides this one
+#   builds_on   ids of papers, of any hub's catalog, whose results its proofs use. Only what is known
+#               before the paper's inventory; its Phase 1 completes the list here
+#   covered_by  what is already formalized, and where
+#   note        anything else
+#   starred     true for a starred paper, on the shorter route through the field
+
+[[family]]
+id = 1
+title = "Structural balance"
+
+[[family]]
+id = 2
+title = "Partition of signed networks"
