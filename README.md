@@ -27,9 +27,9 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Structural balance](#1-structural-balance) | 4 | 0 | 0 | 0 | 4 |
-| [2. Partition of signed networks](#2-partition-of-signed-networks) | 4 | 0 | 0 | 0 | 4 |
-| **All** | **8** | **0** | **0** | **0** | **8** |
+| [1. Structural balance](#1-structural-balance) | 7 | 0 | 0 | 0 | 7 |
+| [2. Partition of signed networks](#2-partition-of-signed-networks) | 6 | 0 | 0 | 0 | 6 |
+| **All** | **13** | **0** | **0** | **0** | **13** |
 
 <!-- END catalog:summary -->
 
@@ -47,13 +47,18 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Structural balance
 
+- [ ] Harary (1953), [On the notion of balance of a signed graph](https://doi.org/10.1307/mmj/1028989917)
+- [ ] ★ Cartwright, Harary (1956), [Structural balance: a generalization of Heider's theory](https://doi.org/10.1037/h0046049)
 - [ ] Zaslavsky (1982), [Signed graphs](https://doi.org/10.1016/0166-218x(82)90033-6)
+- [ ] Facchetti, Iacono, Altafini (2011), [Computing global structural balance in large-scale signed social networks](https://doi.org/10.1073/pnas.1109521108)
 - [ ] Estrada, Benzi (2014), [Walk-based measure of balance in signed networks: Detecting lack of balance in social networks](https://doi.org/10.1103/PhysRevE.90.042802)
 - [ ] Aref, Wilson (2018), [Measuring partial balance in signed networks](https://doi.org/10.1093/comnet/cnx044)
 - [ ] Kirkley, Cantwell, Newman (2019), [Balance in signed networks](https://doi.org/10.1103/PhysRevE.99.012320)
 
 ### 2. Partition of signed networks
 
+- [ ] ★ Davis (1967), [Clustering and Structural Balance in Graphs](https://doi.org/10.1177/001872676702000206)
+- [ ] Doreian, Mrvar (1996), [A partitioning approach to structural balance](https://doi.org/10.1016/0378-8733(95)00259-6)
 - [ ] ★ Traag, Bruggeman (2009), [Community detection in networks with positive and negative links](https://doi.org/10.1103/PhysRevE.80.036115)
 - [ ] Kunegis, Schmidt, Lommatzsch, Lerner, De Luca, Albayrak (2010), [Spectral Analysis of Signed Graphs for Clustering, Prediction and Visualization](https://doi.org/10.1137/1.9781611972801.49)
 - [ ] Hsieh, Chiang, Dhillon (2012), [Low rank modeling of signed networks](https://doi.org/10.1145/2339530.2339612)

@@ -44,9 +44,34 @@ title = "Partition of signed networks"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "zaslavsky1982"
+id = "harary1953"
 family = 1
 order = 1
+authors = "Harary"
+year = "1953"
+title = "On the notion of balance of a signed graph"
+url = "https://doi.org/10.1307/mmj/1028989917"
+kind = "theory"
+root = "Harary1953"
+status = "todo"
+
+[[paper]]
+id = "cartwright1956"
+family = 1
+order = 2
+authors = "Cartwright, Harary"
+year = "1956"
+title = "Structural balance: a generalization of Heider's theory"
+url = "https://doi.org/10.1037/h0046049"
+kind = "theory"
+root = "Cartwright1956"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "zaslavsky1982"
+family = 1
+order = 3
 authors = "Zaslavsky"
 year = "1982"
 title = "Signed graphs"
@@ -56,9 +81,21 @@ root = "Zaslavsky1982"
 status = "todo"
 
 [[paper]]
+id = "facchetti2011"
+family = 1
+order = 4
+authors = "Facchetti, Iacono, Altafini"
+year = "2011"
+title = "Computing global structural balance in large-scale signed social networks"
+url = "https://doi.org/10.1073/pnas.1109521108"
+kind = "theory"
+root = "Facchetti2011"
+status = "todo"
+
+[[paper]]
 id = "estrada2014"
 family = 1
-order = 2
+order = 5
 authors = "Estrada, Benzi"
 year = "2014"
 title = "Walk-based measure of balance in signed networks: Detecting lack of balance in social networks"
@@ -70,7 +107,7 @@ status = "todo"
 [[paper]]
 id = "aref2018"
 family = 1
-order = 3
+order = 6
 authors = "Aref, Wilson"
 year = "2018"
 title = "Measuring partial balance in signed networks"
@@ -82,7 +119,7 @@ status = "todo"
 [[paper]]
 id = "kirkley2019"
 family = 1
-order = 4
+order = 7
 authors = "Kirkley, Cantwell, Newman"
 year = "2019"
 title = "Balance in signed networks"
@@ -96,9 +133,34 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "traag2009"
+id = "davis1967"
 family = 2
 order = 1
+authors = "Davis"
+year = "1967"
+title = "Clustering and Structural Balance in Graphs"
+url = "https://doi.org/10.1177/001872676702000206"
+kind = "theory"
+root = "Davis1967"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "doreian1996"
+family = 2
+order = 2
+authors = "Doreian, Mrvar"
+year = "1996"
+title = "A partitioning approach to structural balance"
+url = "https://doi.org/10.1016/0378-8733(95)00259-6"
+kind = "theory"
+root = "Doreian1996"
+status = "todo"
+
+[[paper]]
+id = "traag2009"
+family = 2
+order = 3
 authors = "Traag, Bruggeman"
 year = "2009"
 title = "Community detection in networks with positive and negative links"
@@ -111,7 +173,7 @@ starred = true
 [[paper]]
 id = "kunegis2010"
 family = 2
-order = 2
+order = 4
 authors = "Kunegis, Schmidt, Lommatzsch, Lerner, De Luca, Albayrak"
 year = "2010"
 title = "Spectral Analysis of Signed Graphs for Clustering, Prediction and Visualization"
@@ -124,7 +186,7 @@ note = "In the 2010 SIAM International Conference on Data Mining (SDM 2010), pp.
 [[paper]]
 id = "hsieh2012"
 family = 2
-order = 3
+order = 5
 authors = "Hsieh, Chiang, Dhillon"
 year = "2012"
 title = "Low rank modeling of signed networks"
@@ -137,7 +199,7 @@ note = "In the 18th ACM SIGKDD International Conference on Knowledge Discovery a
 [[paper]]
 id = "cucuringu2019"
 family = 2
-order = 4
+order = 6
 authors = "Cucuringu, Davies, Glielmo, Tyagi"
 year = "2019"
 title = "SPONGE: A generalized eigenproblem for clustering signed networks"
