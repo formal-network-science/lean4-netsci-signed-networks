@@ -27,9 +27,9 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Structural balance](#1-structural-balance) | 7 | 0 | 0 | 0 | 7 |
+| [1. Structural balance](#1-structural-balance) | 7 | 1 | 0 | 1 | 5 |
 | [2. Partition of signed networks](#2-partition-of-signed-networks) | 6 | 0 | 0 | 0 | 6 |
-| **All** | **13** | **0** | **0** | **0** | **13** |
+| **All** | **13** | **1** | **0** | **1** | **11** |
 
 <!-- END catalog:summary -->
 
@@ -47,8 +47,8 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Structural balance
 
-- [ ] Harary (1953), [On the notion of balance of a signed graph](https://doi.org/10.1307/mmj/1028989917)
-- [ ] ★ Cartwright, Harary (1956), [Structural balance: a generalization of Heider's theory](https://doi.org/10.1037/h0046049)
+- [ ] Harary (1953), [On the notion of balance of a signed graph](https://doi.org/10.1307/mmj/1028989917), partly covered by lean4-cartwright1956
+- [x] ★ Cartwright, Harary (1956), [Structural balance: a generalization of Heider's theory](https://doi.org/10.1037/h0046049): [lean4-cartwright1956](https://github.com/formal-network-science/lean4-cartwright1956)
 - [ ] Zaslavsky (1982), [Signed graphs](https://doi.org/10.1016/0166-218x(82)90033-6)
 - [ ] Facchetti, Iacono, Altafini (2011), [Computing global structural balance in large-scale signed social networks](https://doi.org/10.1073/pnas.1109521108)
 - [ ] Estrada, Benzi (2014), [Walk-based measure of balance in signed networks: Detecting lack of balance in social networks](https://doi.org/10.1103/PhysRevE.90.042802)

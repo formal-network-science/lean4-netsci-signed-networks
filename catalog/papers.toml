@@ -53,7 +53,10 @@ title = "On the notion of balance of a signed graph"
 url = "https://doi.org/10.1307/mmj/1028989917"
 kind = "theory"
 root = "Harary1953"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-cartwright1956", what = "Theorems 2 and 3, on paths and on the two subsets (External.Harary1953), by other arguments than the paper's" },
+]
 
 [[paper]]
 id = "cartwright1956"
@@ -65,7 +68,8 @@ title = "Structural balance: a generalization of Heider's theory"
 url = "https://doi.org/10.1037/h0046049"
 kind = "theory"
 root = "Cartwright1956"
-status = "todo"
+status = "formalized"
+commit = "9ab8b3ac6581eaa03b51455dc0622a03d2158b12"
 starred = true
 
 [[paper]]
