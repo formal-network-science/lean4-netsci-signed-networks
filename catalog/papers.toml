@@ -69,7 +69,7 @@ url = "https://doi.org/10.1037/h0046049"
 kind = "theory"
 root = "Cartwright1956"
 status = "formalized"
-commit = "9ab8b3ac6581eaa03b51455dc0622a03d2158b12"
+commit = "3fa971a268c699d800e1a780fea421aa4c95c29d"
 starred = true
 
 [[paper]]
